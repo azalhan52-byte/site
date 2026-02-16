@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Azalkhan Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <img src="logo.png" alt="Logo">
+  </div>
+  <nav>
+    <a href="#hero">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    <button onclick="openModal()">Sign In</button>
+  </nav>
+</header>
+
+<section id="hero">
+  <div class="hero-content">
+    <h1>Hi, I'm Azalkhan</h1>
+    <p>Frontend Developer & UI Designer focused on building clean, modern and high-performance websites.</p>
+    <button>Explore My Work</button>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>I am a passionate frontend developer dedicated to creating modern, responsive and visually engaging web interfaces. I focus on clean code, user experience and smooth interaction design.</p>
+  <p>My goal is not just to build websites, but to create digital experiences that are intuitive, fast and accessible across all devices.</p>
+  <p>I continuously improve my skills by studying modern frontend technologies and design principles.</p>
+</section>
+
+<section id="services">
+  <h2>Services</h2>
+  <div class="services-container">
+    <div class="service">
+      <h3>Website Development</h3>
+      <p>Creating responsive and optimized websites using HTML, CSS and JavaScript.</p>
+    </div>
+    <div class="service">
+      <h3>UI / UX Design</h3>
+      <p>Designing clean and modern interfaces focused on usability and accessibility.</p>
+    </div>
+    <div class="service">
+      <h3>Performance Optimization</h3>
+      <p>Improving website speed, responsiveness and overall performance.</p>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="experience-item">
+    <h3>Frontend Developer (Student Project)</h3>
+    <p>Developed multiple responsive websites using semantic HTML and modern CSS layouts.</p>
+  </div>
+  <div class="experience-item">
+    <h3>UI Design Practice</h3>
+    <p>Created interface prototypes and layout concepts using design tools and implemented them in code.</p>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="projects-container">
+
+    <div class="project">
+      <img src="project1.jpeg" alt="Project 1">
+      <h3>Landing Page</h3>
+      <p>Responsive marketing landing page with call-to-action sections and smooth scrolling.</p>
+      <p>Technologies: HTML, CSS, Flexbox.</p>
+    </div>
+
+    <div class="project">
+      <img src="project2.jpeg" alt="Project 2">
+      <h3>Portfolio Website</h3>
+      <p>Personal portfolio with animated sections and structured layout.</p>
+      <p>Technologies: HTML, CSS, JavaScript.</p>
+    </div>
+
+    <div class="project">
+      <img src="project3.jpeg" alt="Project 3">
+      <h3>UI Concept</h3>
+      <p>Creative dashboard concept focused on usability and modern design principles.</p>
+      <p>Focus: layout, spacing, typography.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+
+  <div class="skill-bar">
+    <span>HTML</span>
+    <div class="bar"><div class="fill" style="width:90%"></div></div>
+  </div>
+
+  <div class="skill-bar">
+    <span>CSS</span>
+    <div class="bar"><div class="fill" style="width:85%"></div></div>
+  </div>
+
+  <div class="skill-bar">
+    <span>JavaScript</span>
+    <div class="bar"><div class="fill" style="width:70%"></div></div>
+  </div>
+
+</section>
+
+<section id="testimonials">
+  <h2>Testimonials</h2>
+  <div class="testimonial">
+    <p>"Azalkhan demonstrates strong attention to detail and delivers clean, structured layouts."</p>
+    <span>- Academic Supervisor</span>
+  </div>
+  <div class="testimonial">
+    <p>"Projects show good understanding of responsive design and modern UI principles."</p>
+    <span>- Peer Review</span>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <p>If you would like to collaborate or discuss a project, feel free to reach out.</p>
+  <form>
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+    <textarea placeholder="Your Message"></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  © 2026 Azalkhan. All rights reserved.
+</footer>
+
+<div id="modal">
+  <div class="modal-content">
+    <h3>Sign In</h3>
+    <input type="text" placeholder="Email">
+    <input type="password" placeholder="Password">
+    <button onclick="closeModal()">Login</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

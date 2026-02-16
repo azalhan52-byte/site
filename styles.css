@@ -1,0 +1,225 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0a0a0f;
+  color: white;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: #101024;
+}
+
+header .logo img {
+  height: 70px;
+}
+
+header nav a,
+header nav button {
+  margin-left: 20px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+header nav button {
+  padding: 6px 12px;
+  background: #6c63ff;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+header nav button:hover {
+  transform: scale(1.05);
+}
+
+
+#hero {
+  background: linear-gradient(135deg, #6c63ff, #3a0f5c);
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+#hero h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+#hero p {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+#hero button {
+  padding: 12px 24px;
+  border: none;
+  background: #ff6c63;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#hero button:hover {
+  transform: scale(1.05);
+}
+
+
+section {
+  padding: 80px 60px;
+  text-align: center;
+}
+
+
+.projects-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.project {
+  background: #13132f;
+  width: 280px;
+  padding: 15px;
+  border-radius: 10px;
+  transition: 0.3s;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.project:hover {
+  transform: translateY(-8px);
+}
+
+.project img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+
+form {
+  max-width: 400px;
+  margin: 40px auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+form input,
+form textarea {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+form button {
+  padding: 10px;
+  background: #6c63ff;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  transform: scale(1.05);
+}
+
+footer {
+  padding: 20px;
+  text-align: center;
+  background: #0d0d1f;
+}
+
+
+#modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: #1a1a32;
+  padding: 30px;
+  border-radius: 8px;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.services-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.service {
+  background: #13132f;
+  padding: 20px;
+  width: 280px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.service:hover {
+  transform: translateY(-6px);
+}
+
+.experience-item {
+  margin: 20px auto;
+  max-width: 600px;
+}
+
+.skill-bar {
+  max-width: 500px;
+  margin: 20px auto;
+  text-align: left;
+}
+
+.bar {
+  height: 10px;
+  background: #1c1c3a;
+  border-radius: 5px;
+  margin-top: 5px;
+}
+
+.fill {
+  height: 100%;
+  background: #6c63ff;
+  border-radius: 5px;
+}
+
+.testimonial {
+  max-width: 600px;
+  margin: 20px auto;
+  background: #13132f;
+  padding: 20px;
+  border-radius: 10px;
+}
